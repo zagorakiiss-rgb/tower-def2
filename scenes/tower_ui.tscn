@@ -1,0 +1,114 @@
+[gd_scene load_steps=2 format=3 uid="uid://towerui001"]
+
+[ext_resource type="Script" path="res://scripts/tower_ui.gd" id="1_script"]
+
+[node name="TowerUI" type="Panel"]
+custom_minimum_size = Vector2(380, 500)
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -400.0
+offset_top = -500.0
+grow_horizontal = 0
+grow_vertical = 0
+script = ExtResource("1_script")
+
+[node name="Title" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -100.0
+offset_top = 10.0
+offset_right = 100.0
+offset_bottom = 40.0
+grow_horizontal = 2
+text = "🏰 Votre Tour"
+horizontal_alignment = 1
+
+[node name="StatsPanel" type="Panel" parent="."]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_left = 10.0
+offset_top = 50.0
+offset_right = -10.0
+offset_bottom = 150.0
+grow_horizontal = 2
+
+[node name="StatsLabel" type="Label" parent="StatsPanel"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 10.0
+offset_top = 10.0
+offset_right = -10.0
+offset_bottom = -10.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Stats totales:"
+vertical_alignment = 1
+
+[node name="SynergiesLabel" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_left = 10.0
+offset_top = 160.0
+offset_right = -10.0
+offset_bottom = 200.0
+grow_horizontal = 2
+text = "Synergies: Aucune"
+horizontal_alignment = 1
+
+[node name="SlotsContainer" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 40.0
+offset_top = -280.0
+offset_right = -40.0
+offset_bottom = -20.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_constants/separation = 5
+
+[node name="Slot0" type="Button" parent="SlotsContainer"]
+custom_minimum_size = Vector2(300, 35)
+layout_mode = 2
+text = "Emplacement 1 (Haut)"
+
+[node name="Slot1" type="Button" parent="SlotsContainer"]
+custom_minimum_size = Vector2(300, 35)
+layout_mode = 2
+text = "Emplacement 2"
+
+[node name="Slot2" type="Button" parent="SlotsContainer"]
+custom_minimum_size = Vector2(300, 35)
+layout_mode = 2
+text = "Emplacement 3"
+
+[node name="Slot3" type="Button" parent="SlotsContainer"]
+custom_minimum_size = Vector2(300, 35)
+layout_mode = 2
+text = "Emplacement 4"
+
+[node name="Slot4" type="Button" parent="SlotsContainer"]
+custom_minimum_size = Vector2(300, 35)
+layout_mode = 2
+text = "Emplacement 5"
+
+[node name="Slot5" type="Button" parent="SlotsContainer"]
+custom_minimum_size = Vector2(300, 35)
+layout_mode = 2
+text = "Emplacement 6"
+
+[node name="Slot6" type="Button" parent="SlotsContainer"]
+custom_minimum_size = Vector2(300, 35)
+layout_mode = 2
+text = "Emplacement 7 (Bas)"

@@ -1,0 +1,167 @@
+[gd_scene load_steps=3 format=3 uid="uid://battleui001"]
+
+[ext_resource type="Script" path="res://scripts/battle_ui.gd" id="1_script"]
+[ext_resource type="Texture2D" uid="uid://cursor001" path="res://assets/sprites/cursor.png" id="2_cursor"]
+
+[node name="BattleUI" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_script")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.05, 0.05, 0.1, 1)
+
+[node name="Title" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -200.0
+offset_top = 20.0
+offset_right = 200.0
+offset_bottom = 60.0
+grow_horizontal = 2
+theme_override_font_sizes/font_size = 32
+text = "⚔ COMBAT EN COURS"
+horizontal_alignment = 1
+
+[node name="PlayerTower" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 9
+anchor_bottom = 1.0
+offset_left = 100.0
+offset_top = 100.0
+offset_right = 300.0
+offset_bottom = -100.0
+grow_vertical = 2
+theme_override_constants/separation = 10
+
+[node name="PlayerLabel" type="Label" parent="PlayerTower"]
+layout_mode = 2
+text = "👤 VOUS"
+horizontal_alignment = 1
+
+[node name="PlayerHealth" type="ProgressBar" parent="PlayerTower"]
+custom_minimum_size = Vector2(200, 30)
+layout_mode = 2
+max_value = 100.0
+value = 100.0
+tint_progress = Color(0.2, 0.8, 0.2, 1)
+
+[node name="EnemyTower" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 11
+anchor_left = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -300.0
+offset_top = 100.0
+offset_right = -100.0
+offset_bottom = -100.0
+grow_horizontal = 0
+grow_vertical = 2
+theme_override_constants/separation = 10
+
+[node name="EnemyLabel" type="Label" parent="EnemyTower"]
+layout_mode = 2
+text = "👤 ENNEMI"
+horizontal_alignment = 1
+
+[node name="EnemyHealth" type="ProgressBar" parent="EnemyTower"]
+custom_minimum_size = Vector2(200, 30)
+layout_mode = 2
+max_value = 100.0
+value = 100.0
+fill_mode = 1
+tint_progress = Color(0.8, 0.2, 0.2, 1)
+
+[node name="BattleLog" type="Panel" parent="."]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -300.0
+offset_top = -250.0
+offset_right = 300.0
+offset_bottom = -50.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="LogLabel" type="Label" parent="BattleLog"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 10.0
+offset_top = 10.0
+offset_right = -10.0
+offset_bottom = -10.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Début du combat..."
+vertical_alignment = 1
+
+[node name="TurnLabel" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -100.0
+offset_top = 80.0
+offset_right = 100.0
+offset_bottom = 110.0
+grow_horizontal = 2
+text = "Tour 1"
+horizontal_alignment = 1
+
+[node name="ResultPanel" type="Panel" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -200.0
+offset_top = -150.0
+offset_right = 200.0
+offset_bottom = 150.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ResultLabel" type="Label" parent="ResultPanel"]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_top = 50.0
+offset_bottom = 150.0
+grow_horizontal = 2
+theme_override_font_sizes/font_size = 48
+text = "VICTOIRE!"
+horizontal_alignment = 1
+
+[node name="ContinueButton" type="Button" parent="ResultPanel"]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 50.0
+offset_top = -80.0
+offset_right = -50.0
+offset_bottom = -20.0
+grow_horizontal = 2
+grow_vertical = 0
+text = "Continuer"

@@ -1,0 +1,61 @@
+[gd_scene load_steps=2 format=3 uid="uid://shopui001"]
+
+[ext_resource type="Script" path="res://scripts/shop_ui.gd" id="1_script"]
+
+[node name="ShopUI" type="Panel"]
+custom_minimum_size = Vector2(800, 300)
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -300.0
+offset_right = 800.0
+grow_vertical = 0
+script = ExtResource("1_script")
+
+[node name="Title" type="Label" parent="."]
+layout_mode = 1
+offset_left = 20.0
+offset_top = 10.0
+offset_right = 200.0
+offset_bottom = 40.0
+text = "🛒 Boutique"
+
+[node name="ItemsContainer" type="HBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_left = 20.0
+offset_top = 50.0
+offset_right = -20.0
+offset_bottom = 180.0
+grow_horizontal = 2
+theme_override_constants/separation = 20
+
+[node name="Controls" type="HBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 20.0
+offset_top = -80.0
+offset_right = -20.0
+offset_bottom = -20.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_constants/separation = 20
+
+[node name="RefreshButton" type="Button" parent="Controls"]
+custom_minimum_size = Vector2(120, 50)
+layout_mode = 2
+text = "🔄 Rafraîchir (2💰)"
+
+[node name="FreezeButton" type="Button" parent="Controls"]
+custom_minimum_size = Vector2(120, 50)
+layout_mode = 2
+text = "❄ Geler"
+
+[node name="XPButton" type="Button" parent="Controls"]
+custom_minimum_size = Vector2(120, 50)
+layout_mode = 2
+text = "📈 XP (4💰)"
